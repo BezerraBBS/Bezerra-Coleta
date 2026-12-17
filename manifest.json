@@ -1,0 +1,19 @@
+{
+  "name": "Bezerra Coleta — Coleta de Campo Ambiental",
+  "short_name": "Bezerra Coleta",
+  "description": "Aplicativo Offline-First de Coleta Ambiental (GAC, Sondagens, PM, PV, Vistoria, MCE, Arbóreo e Slug Test) — Bezerra Consultoria Ambiental",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#F4F7F6",
+  "theme_color": "#3BAE52",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
